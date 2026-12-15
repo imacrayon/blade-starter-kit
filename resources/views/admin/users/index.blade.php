@@ -58,7 +58,7 @@
                                                     {{ __('Impersonate') }}
                                                 </x-popover.item>
                                             </x-form>
-                                        @endif
+                                        @endcan
                                         <x-form class="contents" x-target="users" :confirm="__('This user will be deleted.')" method="delete" action="{{ route('admin.users.destroy', $user) }}">
                                             <x-popover.item before="phosphor-trash">
                                                 {{ __('Delete') }}
